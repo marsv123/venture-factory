@@ -1,0 +1,9 @@
+[project]
+name = "venture-factory"
+version = "2.6.1"
+description = "AI-powered business validation system with multi-agent debate"
+requires-python = ">=3.10"
+
+[tool.poetry]
+name = "venture-factory"
+version = "2.6.1"
